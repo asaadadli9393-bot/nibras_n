@@ -1,0 +1,25 @@
+{
+  "name": "نبراس الرياضيات — بكالوريا الجزائر",
+  "short_name": "نبراس",
+  "description": "منصة رياضيات البكالوريا الجزائرية بإشراف الأستاذ عدلي أسعد: كشف تدريجي، صيّاد أخطاء، مختبر دوال، جرعة يومية.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbf7ef",
+  "theme_color": "#0f3d3a",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "categories": ["education"],
+  "shortcuts": [
+    { "name": "مولّد التمارين", "url": "/generator" },
+    { "name": "بكالوريا تجريبية", "url": "/bac" },
+    { "name": "الجرعة اليومية", "url": "/daily" },
+    { "name": "مختبر الدوال", "url": "/lab" }
+  ]
+}
